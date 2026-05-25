@@ -1,0 +1,10 @@
+﻿Insights:
+* On the checkout pageT, we had the most success per conversation.
+* User exit rates were higher across Blog page.
+* This meant that users who left from the Pricing page were less likely to convert.
+* Of the users who converted, a majority browsed across multiple pages before eventually dropped off.
+* The site also received much less traffic from social media which, as noted in a previous post about social media for traffic, converts less favorably than either direct or the Google traffic.
+
+
+Conclusion:
+The web traffic analysis helped identify user behavior patterns, major exit pages and conversion trends. The findings suggest that improving high drop-off pages and enhancing user engagement can increase conversions and websites performance.
